@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ishani Goswami — AI/ML engineer building agentic systems, reliable AI workflows, and systems software." />
+  <title>Ishani Goswami | AI/ML Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #080d18; --panel: #101a2b; --panel2: #0d1524;
+      --text: #edf3ff; --muted: #a1aec3; --line: rgba(169,190,222,.16);
+      --cyan: #6ce5df; --blue: #83aaff; --lav: #b5a4ff;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: radial-gradient(ellipse at 80% 0%, rgba(74,117,190,.18), transparent 34%), var(--bg);
+      color: var(--text); font-family: Manrope, sans-serif; line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(var(--max), calc(100% - 44px)); margin: auto; }
+    nav { height: 76px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); }
+    .brand { font-weight:800; letter-spacing:-.05em; font-size:1.08rem; }
+    .brand span { color:var(--cyan); }
+    .navlinks { display:flex; gap:27px; color:var(--muted); font-size:.88rem; }
+    .navlinks a:hover, .textlink:hover { color:var(--cyan); }
+    .hero { padding: 104px 0 92px; display:grid; grid-template-columns:1.45fr .75fr; gap:55px; align-items:center; }
+    .eyebrow { color:var(--cyan); font:500 .76rem "DM Mono", monospace; text-transform:uppercase; letter-spacing:.16em; }
+    h1 { font-size:clamp(3.2rem, 7vw, 6.2rem); letter-spacing:-.075em; line-height:.99; margin:22px 0 24px; }
+    h1 em { color:var(--cyan); font-style:normal; }
+    .lead { color:#bdc9db; font-size:1.08rem; max-width:650px; }
+    .actions { display:flex; gap:13px; flex-wrap:wrap; margin-top:32px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:12px 19px; border-radius:8px; font-weight:700; font-size:.88rem; border:1px solid var(--line); transition:.2s; }
+    .btn.primary { background:var(--cyan); color:#06131b; border-color:var(--cyan); }
+    .btn:hover { transform:translateY(-2px); }
+    .hero-card { border:1px solid var(--line); background:linear-gradient(145deg, rgba(22,37,60,.9), rgba(11,19,33,.9)); border-radius:18px; padding:25px; box-shadow:0 25px 80px rgba(0,0,0,.22); }
+    .orb { width:100%; aspect-ratio:1.1; border-radius:14px; display:grid; place-items:center; background:radial-gradient(circle at 50% 45%, rgba(108,229,223,.2), transparent 38%), linear-gradient(135deg,#172c43,#11182a); overflow:hidden; }
+    .orb svg { width:76%; max-width:230px; }
+    .hero-card small { color:var(--muted); font: .72rem "DM Mono",monospace; }
+    .hero-card h3 { margin:9px 0 2px; font-size:1.05rem; }
+    .hero-card p { color:var(--muted); margin:0; font-size:.88rem; }
+    section { padding:76px 0; border-top:1px solid var(--line); }
+    .section-head { display:flex; justify-content:space-between; gap:25px; align-items:end; margin-bottom:30px; }
+    h2 { font-size:clamp(2rem,4vw,3rem); letter-spacing:-.06em; margin:8px 0 0; line-height:1.1; }
+    .section-note { color:var(--muted); max-width:430px; font-size:.9rem; }
+    .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:17px; }
+    .card { background:linear-gradient(150deg,var(--panel),var(--panel2)); border:1px solid var(--line); border-radius:14px; padding:24px; }
+    .card:hover { border-color:rgba(108,229,223,.48); }
+    .project-top { display:flex; justify-content:space-between; gap:15px; align-items:center; }
+    .number { color:var(--cyan); font: .78rem "DM Mono",monospace; }
+    .project-type { color:var(--muted); font: .7rem "DM Mono",monospace; text-transform:uppercase; letter-spacing:.1em; }
+    h3 { letter-spacing:-.035em; }
+    .card h3 { font-size:1.3rem; margin:15px 0 8px; }
+    .card p { color:var(--muted); font-size:.91rem; margin:0 0 16px; }
+    .tags { display:flex; flex-wrap:wrap; gap:7px; margin-top:18px; }
+    .tag { border:1px solid var(--line); color:#c4d1e5; padding:5px 9px; border-radius:5px; font: .68rem "DM Mono",monospace; }
+    .experience { display:grid; grid-template-columns:210px 1fr; gap:25px; padding:25px 0; border-bottom:1px solid var(--line); }
+    .date { color:var(--cyan); font: .76rem "DM Mono",monospace; }
+    .experience h3 { margin:0 0 4px; font-size:1.18rem; }
+    .sub { color:var(--muted); font-size:.87rem; }
+    ul.clean { margin:15px 0 0; padding-left:18px; color:#c0ccdd; font-size:.9rem; }
+    ul.clean li { margin:7px 0; padding-left:4px; }
+    .skills { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .skill h3 { font-size:.96rem; margin:0 0 10px; }
+    .skill p { color:var(--muted); font-size:.85rem; margin:0; }
+    .edu { display:flex; justify-content:space-between; gap:20px; align-items:center; }
+    .edu h3 { margin:0 0 5px; }
+    .edu p { margin:0; color:var(--muted); font-size:.9rem; }
+    .year { color:var(--cyan); font: .76rem "DM Mono",monospace; white-space:nowrap; }
+    .contact { text-align:center; padding:90px 0 100px; }
+    .contact h2 { max-width:720px; margin:13px auto 18px; }
+    .contact p { color:var(--muted); max-width:540px; margin:0 auto; }
+    .contact .actions { justify-content:center; }
+    footer { border-top:1px solid var(--line); padding:22px 0; color:var(--muted); font-size:.78rem; display:flex; justify-content:space-between; gap:15px; }
+    .textlink { color:var(--cyan); border-bottom:1px solid rgba(108,229,223,.35); }
+    @media(max-width:760px) {
+      .navlinks { gap:13px; font-size:.76rem; }
+      .hero { grid-template-columns:1fr; padding:76px 0 65px; gap:35px; }
+      .hero-card { max-width:390px; }
+      .grid,.skills { grid-template-columns:1fr; }
+      .section-head { display:block; }
+      .section-note { margin-top:15px; }
+      .experience { grid-template-columns:1fr; gap:8px; }
+      .edu { align-items:flex-start; flex-direction:column; gap:8px; }
+    }
+    @media(max-width:440px) {
+      .wrap { width:calc(100% - 30px); }
+      nav { height:auto; padding:18px 0; align-items:flex-start; flex-direction:column; gap:12px; }
+      .navlinks { flex-wrap:wrap; }
+      h1 { font-size:3.25rem; }
+      footer { flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">IG<span>.</span></a>
+      <div class="navlinks">
+        <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <main id="home">
+      <div class="hero">
+        <div>
+          <div class="eyebrow">AI / ML · Agentic Systems · Software Engineering</div>
+          <h1>Building AI<br>that <em>works.</em></h1>
+          <p class="lead">I'm Ishani Goswami, a Computer Science student focused on agentic AI, retrieval-augmented generation, and reliable software systems. I enjoy turning complex ideas into useful, testable products.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">Explore my work ↗</a>
+            <a class="btn" href="mailto:ishanigoswami12@gmail.com">Get in touch</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <div class="orb" aria-label="Abstract technology illustration">
+            <svg viewBox="0 0 260 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="130" cy="115" r="82" stroke="#6ce5df" stroke-opacity=".35"/>
+              <circle cx="130" cy="115" r="59" stroke="#83aaff" stroke-opacity=".65" stroke-dasharray="4 7"/>
+              <path d="M130 35L199 75V155L130 195L61 155V75L130 35Z" stroke="#6ce5df" stroke-width="1.5"/>
+              <path d="M130 75L165 95V135L130 155L95 135V95L130 75Z" fill="#6ce5df" fill-opacity=".12" stroke="#6ce5df"/>
+              <circle cx="130" cy="115" r="13" fill="#6ce5df"/>
+              <circle cx="61" cy="75" r="5" fill="#83aaff"/><circle cx="199" cy="155" r="5" fill="#b5a4ff"/>
+              <path d="M130 35V75M199 75L165 95M61 155L95 135" stroke="#83aaff" stroke-width="2"/>
+            </svg>
+          </div>
+          <div style="padding-top:19px">
+            <small>FOCUS</small>
+            <h3>From intelligent agents to systems-level code</h3>
+            <p>RAG · MCP · LangGraph · C++20 · Edge AI</p>
+          </div>
+        </aside>
+      </div>
+
+      <section id="projects">
+        <div class="section-head">
+          <div><div class="eyebrow">01 / Selected work</div><h2>Projects with purpose.</h2></div>
+          <p class="section-note">A mix of web and mobile development, applied AI, workflow engineering, embedded intelligence, and systems programming.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="project-top"><span class="number">01 —</span><span class="project-type">Web + Mobile · Logistics</span></div>
+            <h3>FleetPulse</h3>
+            <p>A delivery-tracking platform with a driver app and an admin dashboard. <a class="textlink" href="https://fleetpulse-web-19tw.onrender.com" target="_blank" rel="noreferrer">Live demo ↗</a> &nbsp; <a class="textlink" href="https://github.com/Ishanig29/FleetPulse" target="_blank" rel="noreferrer">GitHub ↗</a></p>
+            <ul class="clean">
+              <li>Built a React Native driver app for delivery status updates and incident reports.</li>
+              <li>Connected it to a React dashboard through a FastAPI backend with admin and driver roles.</li>
+              <li>Added delay-risk prediction trained on simulated data; vehicle positions are simulated.</li>
+            </ul>
+            <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">FastAPI</span></div>
+          </article>
+          <article class="card">
+            <div class="project-top"><span class="number">02 —</span><span class="project-type">Agentic AI · RAG</span></div>
+            <h3>EnterpriseIQ</h3>
+            <p>An enterprise knowledge and workflow agent that answers with source citations, recognizes when evidence is insufficient, and uses controlled tools to execute approved workflows.</p>
+            <ul class="clean">
+              <li>Built a RAG agent with evidence-grounded answers and explicit insufficient-evidence handling.</li>
+              <li>Added three Pydantic-validated, allowlisted tools exposed through an MCP server.</li>
+              <li>Implemented approval-gated orchestration and 44 PyTest cases across core safeguards.</li>
+            </ul>
+            <div class="tags"><span class="tag">Python</span><span class="tag">LangChain</span><span class="tag">FastAPI</span><span class="tag">ChromaDB</span><span class="tag">MCP</span></div>
+          </article>
+          <article class="card">
+            <div class="project-top"><span class="number">03 —</span><span class="project-type">Edge AI · IoT Security</span></div>
+            <h3>EdgeGuard AI</h3>
+            <p>An edge-based IoT intrusion detection and response system combining a lightweight detection model with a human-approved incident-response agent.</p>
+            <ul class="clean">
+              <li>Integrated ESP32 sensors with the backend and intrusion-detection model, with LED/buzzer alerts on detected intrusions.</li>
+              <li>Applied knowledge distillation and INT8 quantization to the model; wrote tests and documented measured performance.</li>
+              <li>Built a LangGraph incident-response agent with human approval and a React dashboard.</li>
+            </ul>
+            <div class="tags"><span class="tag">TensorFlow Lite</span><span class="tag">LangGraph</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">ESP32</span></div>
+          </article>
+          <article class="card">
+            <div class="project-top"><span class="number">04 —</span><span class="project-type">Systems · Networking</span></div>
+            <h3>SysCore</h3>
+            <p>An operating-systems simulation platform with scheduling, memory, deadlock avoidance, disk scheduling, and a concurrent TCP service.</p>
+            <ul class="clean">
+              <li>Developed an 11K+ line C++20 simulation engine spanning CPU scheduling, paging, and deadlock avoidance.</li>
+              <li>Implemented a multi-client POSIX socket server with threads, SQLite, and Linux /proc monitoring.</li>
+              <li>Verified with 188 unit and 4 integration tests using AddressSanitizer, UBSan, and ThreadSanitizer.</li>
+            </ul>
+            <div class="tags"><span class="tag">C++20</span><span class="tag">POSIX sockets</span><span class="tag">CMake</span><span class="tag">SQLite</span><span class="tag">Angular</span></div>
+          </article>
+          <article class="card">
+            <div class="project-top"><span class="number">05 —</span><span class="project-type">Applied AI · Finance</span></div>
+            <h3>FinFlow AI</h3>
+            <p>Invoice processing and reconciliation for accounts payable. <a class="textlink" href="https://finflow-ai-23ch.onrender.com" target="_blank" rel="noreferrer">Live demo ↗</a> &nbsp; <a class="textlink" href="https://github.com/Ishanig29/FinFlow-AI" target="_blank" rel="noreferrer">GitHub ↗</a></p>
+            <ul class="clean">
+              <li>Reads PDF invoices, matches purchase orders and reconciles payments.</li>
+              <li>AI extracts fields, while Python Decimal logic checks GST and totals and flags duplicates.</li>
+              <li>Includes approve/reject decisions, an audit log and a discrepancy dashboard; tested on synthetic data.</li>
+            </ul>
+            <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Gemini API</span><span class="tag">React</span><span class="tag">SQLite</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience">
+        <div class="section-head">
+          <div><div class="eyebrow">02 / Experience</div><h2>Where I've contributed.</h2></div>
+        </div>
+        <div class="experience">
+          <div class="date">JUN 2024 — JUL 2025</div>
+          <div>
+            <h3>Machine Learning Intern <span class="sub">· Encodle Engineering, Delhi</span></h3>
+            <ul class="clean">
+              <li>Built a retrieval-augmented chatbot over company documents and refined prompts to improve answer accuracy.</li>
+              <li>Developed an LLM evaluation framework using precision, recall, and F1; improved F1 from 0.78 to 0.85.</li>
+              <li>Created reusable Python components for 50K+ row datasets; vectorization reduced pipeline runtime by about 25% and preparation time by about 40%.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="section-head">
+          <div><div class="eyebrow">03 / Toolkit</div><h2>Tools I work with.</h2></div>
+          <p class="section-note">A practical toolkit across AI engineering, backend development, systems, and software quality.</p>
+        </div>
+        <div class="skills">
+          <div class="card skill"><h3>AI & Machine Learning</h3><p>NLP, RAG, LLM APIs, MCP, LangChain, LangGraph, Scikit-learn, TensorFlow, PyTorch, OpenCV, Pandas, NumPy, model evaluation.</p></div>
+          <div class="card skill"><h3>Programming & Systems</h3><p>Python, C, C++20, Java, SQL, JavaScript, TypeScript, Bash, Linux, TCP/IP, multithreading, data structures, algorithms, ESP32.</p></div>
+          <div class="card skill"><h3>Backend & Data</h3><p>FastAPI, REST APIs, MySQL, PostgreSQL, SQLite, CMake, Git, CI/CD, Docker.</p></div>
+          <div class="card skill"><h3>Security & Quality</h3><p>Secure coding, intrusion detection, TOTP, PyTest, unit and integration testing, debugging, code reviews, AddressSanitizer, UBSan, ThreadSanitizer.</p></div>
+          <div class="card skill"><h3>AI-assisted Development</h3><p>Claude, Cursor, GitHub Copilot — used for code generation, debugging, review, refactoring, and documentation.</p></div>
+          <div class="card skill"><h3>Certifications</h3><p>Udemy: Data Structures and Algorithms in C (2024), C++ (2024), C (2023). MathWorks: Deep Learning and Image Processing Onramps (2025). Scaler: DBMS (2025). Cisco: Networking Basics (2025). Microsoft: GitHub Copilot (2026).</p></div>
+        </div>
+      </section>
+
+      <section id="research">
+        <div class="section-head"><div><div class="eyebrow">Research &amp; Activities</div><h2>Beyond the code.</h2></div></div>
+        <div class="card">
+          <ul class="clean">
+            <li><strong>Adaptive Multimodal Retrieval with Cross-Modal Attention and Confidence-Aware Fusion</strong> (team paper): selected at two platforms, including acceptance by IJSRET.</li>
+            <li><strong>AI-IoT Contactless Multimodal Pain and Emotion Detection</strong> using facial micro-expressions (team paper).</li>
+            <li><strong>Smart Home Guardian:</strong> hybrid ML-based intrusion detection for IoT networks (team paper).</li>
+            <li>Presented two research papers to Heads of Department at SRMIST.</li>
+            <li>DayZero Hackathon (April 2025) and TeachBot Epoch 2.0 Gen AI event (January 2025).</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="section-head">
+          <div><div class="eyebrow">About</div><h2>Curious by default.</h2></div>
+        </div>
+        <div class="card edu">
+          <div><h3>B.Tech — Computer Science & Engineering (AI & ML)</h3><p>SRM Institute of Science and Technology · Chennai, India</p><p style="margin-top:8px">Class XII: 83.5% &nbsp;·&nbsp; Class X: 94.8% &nbsp;·&nbsp; No active backlogs</p></div>
+          <div class="year">EXPECTED 2027</div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <div class="eyebrow">Contact</div>
+        <h2>Have an interesting problem to solve?</h2>
+        <p>I'm open to opportunities and conversations around AI/ML engineering, agentic systems, and software development.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:ishanigoswami12@gmail.com">Email me ↗</a>
+          <a class="btn" href="https://www.linkedin.com/in/ishani-goswami-440038202/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a class="btn" href="https://github.com/Ishanig29" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </section>
+    </main>
+    <footer><span>© 2026 Ishani Goswami</span><span>Designed & built with curiosity.</span></footer>
+  </div>
+</body>
+</html>
